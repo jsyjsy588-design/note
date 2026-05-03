@@ -306,6 +306,16 @@ git commit -m "feat: implement local note app"
 
 保存一次项目快照。这个提交表示：实现了本地备忘录 APK 的主要功能。
 
+### 5.7 本次实际执行结果
+
+本次已经实际执行的提交是：
+
+```text
+4f0eb3f feat: implement local note app and git guide
+```
+
+执行完后，工作区已经变干净了，也就是 `git status` 没有新的未提交改动。
+
 ## 6. 本次 APK 实现了什么
 
 本次项目实现内容：
